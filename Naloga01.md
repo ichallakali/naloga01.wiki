@@ -1,0 +1,1 @@
+Documentation for Naloga 01 – overview of Git features and workflow.
